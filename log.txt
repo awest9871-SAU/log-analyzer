@@ -1,0 +1,5 @@
+INFO: App started
+ERROR: Failed to connect
+WARNING: Low memory
+INFO: User logged in
+ERROR: Timeout occurred
